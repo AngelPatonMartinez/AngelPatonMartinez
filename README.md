@@ -23,3 +23,5 @@ En este espacio documento mis arquitecturas de referencia, laboratorios de Infra
 
 #### 📌 Proyectos Destacados
 *(Próximamente iré fijando aquí mis repositorios con diagramas de arquitectura, análisis de costes y código desplegable)*
+
+📫 **Contacto:** [LinkedIn](https://www.linkedin.com/in/ángel-patón-martínez-74973322b)
