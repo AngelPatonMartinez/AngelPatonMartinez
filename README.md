@@ -1,16 +1,25 @@
-## Hi there 👋
+### Hola, soy Ángel Patón 👋
 
-<!--
-**AngelPatonMartinez/AngelPatonMartinez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Profesional de sistemas e infraestructura IT enfocado en el diseño de arquitecturas Cloud seguras, automatización y alta disponibilidad en **Microsoft Azure** y **AWS**.
 
-Here are some ideas to get you started:
+En este espacio documento mis arquitecturas de referencia, laboratorios de Infraestructura como Código (IaC) y casos de estudio técnicos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### 🏆 Certificaciones
+* **Microsoft Certified: Azure Solutions Architect Expert** (AZ-305 & AZ-104)
+* **AWS Certified Solutions Architect – Associate**
+* **Microsoft Certified: Azure Fundamentals** (AZ-900)
+* **AWS Certified Cloud Practitioner**
+
+---
+
+#### 🛠️ Stack Técnico y Enfoque
+* **Cloud:** Microsoft Azure (VNets, Hub-and-Spoke, Azure Policy, RBAC, Monitor, Arc), AWS
+* **Automatización e IaC:** Terraform, Ansible, GitHub Actions
+* **Sistemas y Redes:** Administración de sistemas Windows/Linux, resolución de incidencias críticas, seguridad perimetral y aislamiento de red
+
+---
+
+#### 📌 Proyectos Destacados
+*(Próximamente iré fijando aquí mis repositorios con diagramas de arquitectura, análisis de costes y código desplegable)*
